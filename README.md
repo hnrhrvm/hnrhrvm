@@ -1,5 +1,8 @@
-## Hi there 👋
+## Hi, I'm Henri Harvima 👋
 
+I am a student at LAB University of Applied Sciences, and I use this GitHub profile to store my study assignments, materials, and projects.
+
+Although I have long professional experience from working life, I am still at an early stage in my journey as a developer. This space is where I practice, experiment, and grow my skills in software development.
 <!--
 **hnrhrvm/hnrhrvm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
